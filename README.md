@@ -1,44 +1,32 @@
-# racehub
+# RaceHub — Event & Runner Registration Platform
 
-This template should help get you started developing with Vue 3 in Vite.
+A full-stack web application for discovering running events, managing participant registrations, and tracking event analytics.
 
-## Recommended IDE Setup
+## Key Features                       
+- **Event Discovery & Registration:** Browse upcoming events and complete streamlined runner registrations.
+- **Admin Authentication:** Secure login and role-based access control powered by Laravel Sanctum.
+- **Event Management:** Create, update, and manage event schedules and participant lists.
+- **Analytics Dashboard:** Visual registration metrics and insights built with Chart.js.
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+## Tech Stack                                 
+- **Frontend:** Vue 3, Vite, JavaScript, HTML5, CSS3, Chart.js
+- **Backend:** PHP, Laravel 13, Laravel Sanctum, REST APIs
+- **Database:** MariaDB / MySQL
 
-## Recommended Browser Setup
+## Local Setup                                
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
-
-## Customize configuration
-
-See [Vite Configuration Reference](https://vite.dev/config/).
-
-## Project Setup
-
-```sh
+### Frontend                                
+```bash
 npm install
-```
-
-### Compile and Hot-Reload for Development
-
-```sh
 npm run dev
 ```
 
-### Compile and Minify for Production
-
-```sh
-npm run build
-```
-
-### Lint with [ESLint](https://eslint.org/)
-
-```sh
-npm run lint
+### Backend                                   
+```bash
+cd backend
+composer install
+cp .env.example .env
+php artisan key:generate
+php artisan migrate
+php artisan serve
 ```
